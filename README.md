@@ -173,6 +173,18 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 **Session Slides and File Parts:** Available at the [Session 4](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%204) folder.
 
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Flexible%20Hose.png" width="500"> 
+
+**Figure:** _BONUS: A flexible hose_.
+</p>
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Submarine.png" width="500"> 
+
+**Figure:** _BONUS: A simple model of a submarine_.
+</p>
+
 ([ back to top ](#back_to_top))
 
 ---

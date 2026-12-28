@@ -171,7 +171,13 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 4](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%204) folder.
+**Session Slides and File Parts:** Available at the [Session 4](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%204) folder. The Tennis Racket file is very heavy, so it is instead available [here](https://drive.google.com/file/d/1UMSEjGRmnyRdRheZiLmNXmZAObyMCgwK/view?usp=sharing).
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Tennis%20Racket.png" width="500"> 
+
+**Figure:** _A junior tennis racket_.
+</p>
 
 <p align="left">
 <img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Flexible%20Hose.png" width="500"> 

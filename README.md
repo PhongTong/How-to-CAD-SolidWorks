@@ -168,7 +168,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * A model of a [Waco QCF-2](https://upload.wikimedia.org/wikipedia/commons/5/5a/Waco_QCF-2_%28NC11427%29.jpg) aircraft.
 
 **Session Recordings:** 
-* Asynchronous: To be posted.
+* Asynchronous: https://youtu.be/gGi8kcxQXzs.
 * In-person: To be posted.
 
 **Session Slides and File Parts:** Available at the [Session 4](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%204) folder. The Tennis Racket file is very heavy, so it is instead available [here](https://drive.google.com/file/d/1UMSEjGRmnyRdRheZiLmNXmZAObyMCgwK/view?usp=sharing).

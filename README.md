@@ -180,6 +180,24 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 </p>
 
 <p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Waco%20QCF-2%20-%20Isometric%20view.png" width="500"> 
+
+**Figure:** _A model of a Waco QCF-2 - Isometric View_.
+</p>
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Waco%20QCF-2%20-%20Side%20View.png" width="500"> 
+
+**Figure:** _A model of a Waco QCF-2 - Side View_.
+</p>
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Waco%20QCF-2%20-%20Front%20View.png" width="500"> 
+
+**Figure:** _A model of a Waco QCF-2 - Front View_.
+</p>
+
+<p align="left">
 <img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%204/Flexible%20Hose.png" width="500"> 
 
 **Figure:** _BONUS: A flexible hose_.
